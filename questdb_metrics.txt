@@ -1,0 +1,21 @@
+ ================================================================================
+SUMMARY TABLE OF ALL QUESTDB TABLES
+================================================================================
+
+| Application        | Table Name                       | Primary Metrics Recorded                                  |
+|--------------------|----------------------------------|----------------------------------------------------------|
+| Audio Publisher    | av_pub_dbfs                      | deviceId, dBFS                                           |
+| Audio Publisher    | av_pub_avDrift                   | deviceId, avDrift, fps, period_between_vid_frame          |
+| MultiCam Middleware| av_mixer_audio1_metrics          | audio1_latency, audio1_buffer                            |
+| MultiCam Middleware| av_mixer_audio2_metrics          | audio2_latency, audio2_buffer                            |
+| MultiCam Middleware| av_mixer_audio3_metrics          | audio3_latency, audio3_buffer                            |
+| MultiCam Middleware| av_mixer_heartbeat               | measurement, CameraId, IsConnected                       |
+| MultiCam Middleware| av_mixer_microphone_switchiing   | measurement, mic[1-3]_dBFS, mic[1-3]_isThresh, hysterisis, selectedMic |
+| Web Frontend       | av_frontend_video1               | measurement, video1_latency, video1_bufflen, video1_avDrift |
+| Web Frontend       | av_frontend_video2               | measurement, video2_latency, video2_bufflen, video2_avDrift |
+| Web Frontend       | av_frontend_video3               | measurement, video3_latency, video3_bufflen, video3_avDrift |
+| Web Frontend       | av_frontend_audio                | measurement, audio1_latency                              |
+| Web Frontend       | av_frontend_audio2               | measurement, audio2_latency                              |
+| Web Frontend       | av_frontend_audio3               | measurement, audio3_latency                              |
+================================================================================
+

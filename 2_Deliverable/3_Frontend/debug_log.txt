@@ -1,0 +1,3 @@
+audio threshholding should be based on loudest microphone. 
+
+

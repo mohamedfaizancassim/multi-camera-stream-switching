@@ -1,0 +1,18 @@
+# Setting the base image
+FROM  ubuntu:24.04
+
+#Setting up debian-non interactive front end.
+WORKDIR app
+
+#Coppying source directories to container
+COPY include/ include/
+COPY lib/ lib/
+COPY src/ src/
+COPY CMakeLists.txt .
+COPY install_prerequisites.sh .
+
+RUN chmod +x install_prerequisites.sh && ./install_prerequisites.sh -y
+
+# Configure, Compile and Build using CMake
+RUN cmake -B build -S . && cmake --build build --parallel $(nproc --ignore=5)
+

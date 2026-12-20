@@ -1,0 +1,10 @@
+# Build artifacts and directories
+build/
+bin/
+
+# Temporary files / IDE files
+*.o
+*.a
+*.so
+compile_commands.json
+

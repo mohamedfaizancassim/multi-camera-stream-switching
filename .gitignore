@@ -1,0 +1,28 @@
+# Build directories
+build/
+*.mp3
+
+# Rust / Cargo build directories
+target/
+**/target/
+
+# C++ / CMake build directories and dependencies
+build/
+**/build/
+_deps/
+**/_deps/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeConfigureLog.yaml
+CPackConfig.cmake
+CPackSourceConfig.cmake
+compile_commands.json
+
+# Compiled object files, static libraries, and shared libraries
+*.o
+*.a
+*.so
+*.d
+
+

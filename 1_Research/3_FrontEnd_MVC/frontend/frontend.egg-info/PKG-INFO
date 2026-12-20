@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: frontend
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.14
+Description-Content-Type: text/markdown
+Requires-Dist: eclipse-zenoh>=1.9.0
+Requires-Dist: matplotlib>=3.11.0
+Requires-Dist: nicegui>=3.14.0
+Requires-Dist: numpy>=2.5.1
+Requires-Dist: sounddevice>=0.5.5

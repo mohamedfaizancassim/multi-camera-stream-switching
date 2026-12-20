@@ -127,8 +127,7 @@ The following limitations apply across the respective sub-components of the syst
 
 
 # Contact Info
-**Name and Email**: Mohamed Faizan Cassim (m.f.cassim@amrc.co.uk)  
-**Working Location**: Digtal Team | AMRC North West
+**Name and Email**: Mohamed Faizan Cassim (faizancassim@gmail.com)  
 
 
 
